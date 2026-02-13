@@ -21,3 +21,5 @@ Webapp pour une agence de voyage temporel fictive, créée avec IA générative.
 
 ## 📄 Licence
 Projet pédagogique - M1/M2 Digital & IA
+
+Lien du site https://time-travel-agency-s-spbm.bolt.host/
